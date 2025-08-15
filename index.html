@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KILIÇ LAW FIRM - Profesyonel Hukuki Çözümler</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Language Toggle -->
+    <div class="language-toggle" id="languageToggle">
+        <i class="fas fa-language"></i> <span data-i18n="language-toggle-text">EN</span>
+    </div>
+
+    <!-- Theme Toggle -->
+    <div class="theme-toggle" id="themeToggle">
+        <i class="fas fa-sun" id="themeIcon"></i>
+    </div>
+    
+    <!-- Phone Toggle -->
+    <a href="tel:+905301022091" class="phone-toggle">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <!-- Header Section -->
+    <header class="header" id="home">
+        <div class="logo">
+            <i class="fas fa-balance-scale"></i>
+        </div>
+        <h1 class="firm-name" data-i18n="firm-name">KILIÇ LAW FIRM</h1>
+        <h2 class="lawyer-name" data-i18n="lawyer-name">Ömer Kılıç</h2>
+        <p class="tagline" data-i18n="tagline">Profesyonel ve Güvenilir Hukuki Çözümler</p>
+        <div class="header-buttons">
+            <a href="#contact" class="btn-contact" data-i18n="btn-contact">İletişime Geçin</a>
+            <a href="tel:+905301022091" class="btn-phone">
+                <i class="fas fa-phone"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <div class="main-content">
+        <!-- Sidebar Menu -->
+        <aside class="sidebar">
+            <h2 class="section-title" data-i18n="menu-title">Hizmetlerimiz</h2>
+            <nav class="menu">
+                <ul>
+                    <li><a href="#" class="menu-item active" data-content="miras" data-i18n="menu-miras">Miras Hukuku</a></li>
+                    <li><a href="#" class="menu-item" data-content="enerji" data-i18n="menu-enerji">Enerji Hukuku</a></li>
+                    <li><a href="#" class="menu-item" data-content="sozlesme" data-i18n="menu-sozlesme">Sözleşme Hukuku</a></li>
+                    <li><a href="#" class="menu-item" data-content="is" data-i18n="menu-is">İş Hukuku</a></li>
+                    <li><a href="#" class="menu-item" data-content="ticaret" data-i18n="menu-ticaret">Ticaret Hukuku</a></li>
+                    <li><a href="#" class="menu-item" data-content="ceza" data-i18n="menu-ceza">Ceza Hukuku</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Content Area -->
+        <main class="content-area">
+            <div id="contentDiv">
+                <!-- İçerik buraya yüklenecek -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title" data-i18n="contact-title">İletişim</h2>
+        <div class="contact-info">
+            <a href="https://www.google.com/maps?q=38.734908,35.472066" target="_blank" class="contact-item contact-link">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3 data-i18n="contact-adres">Adres</h3>
+                <p>Kayseri Sümer Hukuk Plaza No:31</p>
+            </a>
+            <a href="tel:+905301022091" class="contact-item contact-link">
+                <i class="fas fa-phone"></i>
+                <h3 data-i18n="contact-telefon">Telefon</h3>
+                <p>+90 530 102 20 91</p>
+            </a>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <h3 data-i18n="contact-eposta">E-posta</h3>
+                <p><a href="mailto:info@kiliclawfirm.com" class="contact-link">info@kiliclawfirm.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title" data-i18n="about-title">Hakkımda</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p data-i18n="about-text-1">
+                    <span class="highlight">KILIÇ LAW FIRM</span> olarak, alanında uzmanlaşmış tek kişilik bir hukuk bürosuyuz. 
+                    2025 yılından bu yana çeşitli hukuk dallarında müvekkillerimize profesyonel danışmanlık ve savunma hizmeti sunmaktayız.
+                </p>
+                <p data-i18n="about-text-2">
+                    Müvekkillerimizin haklarını korumak ve en iyi sonucu elde etmek için titizlikle çalışıyoruz. 
+                    Her dava, her müşteri bizim için eşsizdir ve bu nedenle her zaman özgün çözümler geliştiririz.
+                </p>
+                <p data-i18n="about-text-3">
+                    Güven, şeffaflık ve dürüstlük ilkelerimiz doğrultusunda, her zaman en yüksek etik değerlere bağlı kalıyoruz.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p data-i18n="footer-text">&copy; 2025 KILIÇ LAW FIRM. Tüm hakları saklıdır.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <!-- Scroll to Top Button -->
+    <div id="scrollToTopBtn" class="scroll-to-top-btn" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+</body>
+</html>
